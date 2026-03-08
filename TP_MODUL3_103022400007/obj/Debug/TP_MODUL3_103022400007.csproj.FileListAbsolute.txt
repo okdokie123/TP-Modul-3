@@ -1,0 +1,10 @@
+C:\Users\Erland\OneDrive\Documents\Kuliah stuff\Semester 4\KPL\Lab\CodeProject\TP_MODUL3_103022400007\TP_MODUL3_103022400007\bin\Debug\TP_MODUL3_103022400007.exe.config
+C:\Users\Erland\OneDrive\Documents\Kuliah stuff\Semester 4\KPL\Lab\CodeProject\TP_MODUL3_103022400007\TP_MODUL3_103022400007\bin\Debug\TP_MODUL3_103022400007.exe
+C:\Users\Erland\OneDrive\Documents\Kuliah stuff\Semester 4\KPL\Lab\CodeProject\TP_MODUL3_103022400007\TP_MODUL3_103022400007\bin\Debug\TP_MODUL3_103022400007.pdb
+C:\Users\Erland\OneDrive\Documents\Kuliah stuff\Semester 4\KPL\Lab\CodeProject\TP_MODUL3_103022400007\TP_MODUL3_103022400007\obj\Debug\TP_MODUL3_103022400007.csproj.AssemblyReference.cache
+C:\Users\Erland\OneDrive\Documents\Kuliah stuff\Semester 4\KPL\Lab\CodeProject\TP_MODUL3_103022400007\TP_MODUL3_103022400007\obj\Debug\TP_MODUL3_103022400007.Form1.resources
+C:\Users\Erland\OneDrive\Documents\Kuliah stuff\Semester 4\KPL\Lab\CodeProject\TP_MODUL3_103022400007\TP_MODUL3_103022400007\obj\Debug\TP_MODUL3_103022400007.Properties.Resources.resources
+C:\Users\Erland\OneDrive\Documents\Kuliah stuff\Semester 4\KPL\Lab\CodeProject\TP_MODUL3_103022400007\TP_MODUL3_103022400007\obj\Debug\TP_MODUL3_103022400007.csproj.GenerateResource.cache
+C:\Users\Erland\OneDrive\Documents\Kuliah stuff\Semester 4\KPL\Lab\CodeProject\TP_MODUL3_103022400007\TP_MODUL3_103022400007\obj\Debug\TP_MODUL3_103022400007.csproj.CoreCompileInputs.cache
+C:\Users\Erland\OneDrive\Documents\Kuliah stuff\Semester 4\KPL\Lab\CodeProject\TP_MODUL3_103022400007\TP_MODUL3_103022400007\obj\Debug\TP_MODUL3_103022400007.exe
+C:\Users\Erland\OneDrive\Documents\Kuliah stuff\Semester 4\KPL\Lab\CodeProject\TP_MODUL3_103022400007\TP_MODUL3_103022400007\obj\Debug\TP_MODUL3_103022400007.pdb
